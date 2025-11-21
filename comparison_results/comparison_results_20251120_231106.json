@@ -1,0 +1,3660 @@
+{
+  "test_config": "test_config.json",
+  "test_time": "20251120_231106",
+  "results": [
+    {
+      "image_path": "screenshot_20251119_224119.png",
+      "expected_captcha": "5163",
+      "description": "验证码测试1",
+      "paddleocr": {
+        "image_path": "screenshot_20251119_224119.png",
+        "ocr_library": "paddleocr",
+        "recognized_text": "TENSOF  aisoc_test1 Code 10 Forget the password Log In $  EN |English",
+        "results": [
+          {
+            "text": "TENSOF",
+            "confidence": 0.9418,
+            "bbox": [
+              [
+                0,
+                235
+              ],
+              [
+                954,
+                260
+              ],
+              [
+                948,
+                474
+              ],
+              [
+                0,
+                449
+              ]
+            ]
+          },
+          {
+            "text": "",
+            "confidence": 0.0,
+            "bbox": [
+              [
+                1043,
+                299
+              ],
+              [
+                1235,
+                303
+              ],
+              [
+                1234,
+                338
+              ],
+              [
+                1042,
+                334
+              ]
+            ]
+          },
+          {
+            "text": "aisoc_test1",
+            "confidence": 0.997,
+            "bbox": [
+              [
+                984,
+                358
+              ],
+              [
+                1080,
+                361
+              ],
+              [
+                1080,
+                379
+              ],
+              [
+                984,
+                376
+              ]
+            ]
+          },
+          {
+            "text": "Code",
+            "confidence": 0.9998,
+            "bbox": [
+              [
+                986,
+                474
+              ],
+              [
+                1033,
+                474
+              ],
+              [
+                1033,
+                493
+              ],
+              [
+                986,
+                493
+              ]
+            ]
+          },
+          {
+            "text": "10",
+            "confidence": 0.6506,
+            "bbox": [
+              [
+                1184,
+                474
+              ],
+              [
+                1209,
+                474
+              ],
+              [
+                1209,
+                489
+              ],
+              [
+                1184,
+                489
+              ]
+            ]
+          },
+          {
+            "text": "Forget the password",
+            "confidence": 0.9979,
+            "bbox": [
+              [
+                1094,
+                514
+              ],
+              [
+                1240,
+                514
+              ],
+              [
+                1240,
+                531
+              ],
+              [
+                1094,
+                531
+              ]
+            ]
+          },
+          {
+            "text": "Log In",
+            "confidence": 0.9996,
+            "bbox": [
+              [
+                1081,
+                555
+              ],
+              [
+                1137,
+                555
+              ],
+              [
+                1137,
+                577
+              ],
+              [
+                1081,
+                577
+              ]
+            ]
+          },
+          {
+            "text": "$",
+            "confidence": 0.2367,
+            "bbox": [
+              [
+                1001,
+                606
+              ],
+              [
+                1011,
+                606
+              ],
+              [
+                1011,
+                615
+              ],
+              [
+                1001,
+                615
+              ]
+            ]
+          },
+          {
+            "text": "",
+            "confidence": 0.0,
+            "bbox": [
+              [
+                1018,
+                599
+              ],
+              [
+                1088,
+                599
+              ],
+              [
+                1088,
+                620
+              ],
+              [
+                1018,
+                620
+              ]
+            ]
+          },
+          {
+            "text": "EN",
+            "confidence": 0.9964,
+            "bbox": [
+              [
+                1130,
+                600
+              ],
+              [
+                1154,
+                600
+              ],
+              [
+                1154,
+                616
+              ],
+              [
+                1130,
+                616
+              ]
+            ]
+          },
+          {
+            "text": "|English",
+            "confidence": 0.9417,
+            "bbox": [
+              [
+                1152,
+                597
+              ],
+              [
+                1217,
+                597
+              ],
+              [
+                1217,
+                618
+              ],
+              [
+                1152,
+                618
+              ]
+            ]
+          }
+        ],
+        "processing_time": 5.3312,
+        "is_correct": false,
+        "accuracy": 0.25,
+        "match_type": "partial"
+      },
+      "easyocr": {
+        "image_path": "screenshot_20251119_224119.png",
+        "ocr_library": "easyocr",
+        "recognized_text": "#ANI%Sman TENSOF aisoc_testl Code Forget the password Mmitty [English Log",
+        "results": [
+          {
+            "text": "#ANI%Sman",
+            "confidence": 0.0218,
+            "bbox": [
+              [
+                943,
+                324
+              ],
+              [
+                1113,
+                324
+              ],
+              [
+                1113,
+                360
+              ],
+              [
+                943,
+                360
+              ]
+            ]
+          },
+          {
+            "text": "TENSOF",
+            "confidence": 0.8945,
+            "bbox": [
+              [
+                0,
+                286
+              ],
+              [
+                874,
+                286
+              ],
+              [
+                874,
+                494
+              ],
+              [
+                0,
+                494
+              ]
+            ]
+          },
+          {
+            "text": "aisoc_testl",
+            "confidence": 0.9865,
+            "bbox": [
+              [
+                899,
+                383
+              ],
+              [
+                981,
+                383
+              ],
+              [
+                981,
+                399
+              ],
+              [
+                899,
+                399
+              ]
+            ]
+          },
+          {
+            "text": "Code",
+            "confidence": 0.9465,
+            "bbox": [
+              [
+                899,
+                487
+              ],
+              [
+                939,
+                487
+              ],
+              [
+                939,
+                503
+              ],
+              [
+                899,
+                503
+              ]
+            ]
+          },
+          {
+            "text": "Forget the password",
+            "confidence": 0.7452,
+            "bbox": [
+              [
+                988,
+                520
+              ],
+              [
+                1115,
+                520
+              ],
+              [
+                1115,
+                538
+              ],
+              [
+                988,
+                538
+              ]
+            ]
+          },
+          {
+            "text": "Mmitty",
+            "confidence": 0.0294,
+            "bbox": [
+              [
+                921,
+                593
+              ],
+              [
+                984,
+                593
+              ],
+              [
+                984,
+                618
+              ],
+              [
+                921,
+                618
+              ]
+            ]
+          },
+          {
+            "text": "[English",
+            "confidence": 0.455,
+            "bbox": [
+              [
+                1039,
+                597
+              ],
+              [
+                1095,
+                597
+              ],
+              [
+                1095,
+                617
+              ],
+              [
+                1039,
+                617
+              ]
+            ]
+          },
+          {
+            "text": "Log",
+            "confidence": 0.9992,
+            "bbox": [
+              [
+                979.03,
+                557.25
+              ],
+              [
+                1010.88,
+                561.33
+              ],
+              [
+                1007.97,
+                578.75
+              ],
+              [
+                976.12,
+                573.67
+              ]
+            ]
+          }
+        ],
+        "processing_time": 1.964,
+        "is_correct": false,
+        "accuracy": 0.0,
+        "match_type": "none"
+      },
+      "tesseract": {
+        "image_path": "screenshot_20251119_224119.png",
+        "ocr_library": "tesseract",
+        "recognized_text": "",
+        "results": [],
+        "processing_time": 0.4338,
+        "psm_mode": 7,
+        "is_correct": false,
+        "accuracy": 0.0,
+        "match_type": "none"
+      }
+    },
+    {
+      "image_path": "screenshot_20251120_111342.png",
+      "expected_captcha": "4992",
+      "description": "验证码测试2",
+      "paddleocr": {
+        "image_path": "screenshot_20251120_111342.png",
+        "ocr_library": "paddleocr",
+        "recognized_text": "TENSOF  aisoc test1 Code 4992 Forget the password E Log In  EN English",
+        "results": [
+          {
+            "text": "TENSOF",
+            "confidence": 0.9615,
+            "bbox": [
+              [
+                0,
+                232
+              ],
+              [
+                954,
+                258
+              ],
+              [
+                948,
+                475
+              ],
+              [
+                0,
+                449
+              ]
+            ]
+          },
+          {
+            "text": "",
+            "confidence": 0.0,
+            "bbox": [
+              [
+                1044,
+                298
+              ],
+              [
+                1236,
+                302
+              ],
+              [
+                1235,
+                337
+              ],
+              [
+                1043,
+                333
+              ]
+            ]
+          },
+          {
+            "text": "aisoc test1",
+            "confidence": 0.9551,
+            "bbox": [
+              [
+                985,
+                357
+              ],
+              [
+                1081,
+                360
+              ],
+              [
+                1081,
+                377
+              ],
+              [
+                985,
+                374
+              ]
+            ]
+          },
+          {
+            "text": "Code",
+            "confidence": 0.9998,
+            "bbox": [
+              [
+                984,
+                473
+              ],
+              [
+                1033,
+                470
+              ],
+              [
+                1034,
+                492
+              ],
+              [
+                985,
+                495
+              ]
+            ]
+          },
+          {
+            "text": "4992",
+            "confidence": 0.9799,
+            "bbox": [
+              [
+                1129,
+                464
+              ],
+              [
+                1197,
+                468
+              ],
+              [
+                1196,
+                497
+              ],
+              [
+                1128,
+                493
+              ]
+            ]
+          },
+          {
+            "text": "Forget the password",
+            "confidence": 0.9967,
+            "bbox": [
+              [
+                1094,
+                513
+              ],
+              [
+                1239,
+                513
+              ],
+              [
+                1239,
+                530
+              ],
+              [
+                1094,
+                530
+              ]
+            ]
+          },
+          {
+            "text": "E",
+            "confidence": 0.2355,
+            "bbox": [
+              [
+                206,
+                548
+              ],
+              [
+                375,
+                535
+              ],
+              [
+                379,
+                589
+              ],
+              [
+                210,
+                603
+              ]
+            ]
+          },
+          {
+            "text": "Log In",
+            "confidence": 0.9993,
+            "bbox": [
+              [
+                1081,
+                555
+              ],
+              [
+                1137,
+                555
+              ],
+              [
+                1137,
+                577
+              ],
+              [
+                1081,
+                577
+              ]
+            ]
+          },
+          {
+            "text": "",
+            "confidence": 0.0,
+            "bbox": [
+              [
+                1017,
+                599
+              ],
+              [
+                1089,
+                597
+              ],
+              [
+                1089,
+                618
+              ],
+              [
+                1017,
+                620
+              ]
+            ]
+          },
+          {
+            "text": "EN",
+            "confidence": 0.9997,
+            "bbox": [
+              [
+                1131,
+                599
+              ],
+              [
+                1155,
+                599
+              ],
+              [
+                1155,
+                616
+              ],
+              [
+                1131,
+                616
+              ]
+            ]
+          },
+          {
+            "text": "English",
+            "confidence": 0.9999,
+            "bbox": [
+              [
+                1153,
+                597
+              ],
+              [
+                1217,
+                597
+              ],
+              [
+                1217,
+                618
+              ],
+              [
+                1153,
+                618
+              ]
+            ]
+          }
+        ],
+        "processing_time": 4.8605,
+        "is_correct": true,
+        "accuracy": 1.0,
+        "match_type": "exact"
+      },
+      "easyocr": {
+        "image_path": "screenshot_20251120_111342.png",
+        "ocr_library": "easyocr",
+        "recognized_text": "#ANI%Sman TENSOE aisoc_testl Code 499 Forget the password jajif+y [English Log",
+        "results": [
+          {
+            "text": "#ANI%Sman",
+            "confidence": 0.0299,
+            "bbox": [
+              [
+                945,
+                324
+              ],
+              [
+                1113,
+                324
+              ],
+              [
+                1113,
+                360
+              ],
+              [
+                945,
+                360
+              ]
+            ]
+          },
+          {
+            "text": "TENSOE",
+            "confidence": 0.3811,
+            "bbox": [
+              [
+                0,
+                286
+              ],
+              [
+                873,
+                286
+              ],
+              [
+                873,
+                494
+              ],
+              [
+                0,
+                494
+              ]
+            ]
+          },
+          {
+            "text": "aisoc_testl",
+            "confidence": 0.9865,
+            "bbox": [
+              [
+                899,
+                383
+              ],
+              [
+                981,
+                383
+              ],
+              [
+                981,
+                399
+              ],
+              [
+                899,
+                399
+              ]
+            ]
+          },
+          {
+            "text": "Code",
+            "confidence": 0.9465,
+            "bbox": [
+              [
+                899,
+                487
+              ],
+              [
+                939,
+                487
+              ],
+              [
+                939,
+                503
+              ],
+              [
+                899,
+                503
+              ]
+            ]
+          },
+          {
+            "text": "499",
+            "confidence": 0.6282,
+            "bbox": [
+              [
+                1018,
+                480
+              ],
+              [
+                1082,
+                480
+              ],
+              [
+                1082,
+                506
+              ],
+              [
+                1018,
+                506
+              ]
+            ]
+          },
+          {
+            "text": "Forget the password",
+            "confidence": 0.7452,
+            "bbox": [
+              [
+                988,
+                520
+              ],
+              [
+                1115,
+                520
+              ],
+              [
+                1115,
+                538
+              ],
+              [
+                988,
+                538
+              ]
+            ]
+          },
+          {
+            "text": "jajif+y",
+            "confidence": 0.0925,
+            "bbox": [
+              [
+                923,
+                597
+              ],
+              [
+                983,
+                597
+              ],
+              [
+                983,
+                617
+              ],
+              [
+                923,
+                617
+              ]
+            ]
+          },
+          {
+            "text": "[English",
+            "confidence": 0.455,
+            "bbox": [
+              [
+                1039,
+                597
+              ],
+              [
+                1095,
+                597
+              ],
+              [
+                1095,
+                617
+              ],
+              [
+                1039,
+                617
+              ]
+            ]
+          },
+          {
+            "text": "Log",
+            "confidence": 0.9992,
+            "bbox": [
+              [
+                979.03,
+                557.25
+              ],
+              [
+                1010.88,
+                561.33
+              ],
+              [
+                1007.97,
+                578.75
+              ],
+              [
+                976.12,
+                573.67
+              ]
+            ]
+          }
+        ],
+        "processing_time": 1.9313,
+        "is_correct": false,
+        "accuracy": 0.75,
+        "match_type": "partial"
+      },
+      "tesseract": {
+        "image_path": "screenshot_20251120_111342.png",
+        "ocr_library": "tesseract",
+        "recognized_text": "",
+        "results": [],
+        "processing_time": 0.4258,
+        "psm_mode": 7,
+        "is_correct": false,
+        "accuracy": 0.0,
+        "match_type": "none"
+      }
+    },
+    {
+      "image_path": "screenshot_20251119_210711.png",
+      "expected_captcha": "1107",
+      "description": "验证码测试3",
+      "paddleocr": {
+        "image_path": "screenshot_20251119_210711.png",
+        "ocr_library": "paddleocr",
+        "recognized_text": "TENSOF  aisoc_test1 Code 1107 Forget the password Log In *  EN English",
+        "results": [
+          {
+            "text": "TENSOF",
+            "confidence": 0.9884,
+            "bbox": [
+              [
+                0,
+                223
+              ],
+              [
+                962,
+                259
+              ],
+              [
+                954,
+                483
+              ],
+              [
+                0,
+                447
+              ]
+            ]
+          },
+          {
+            "text": "",
+            "confidence": 0.0,
+            "bbox": [
+              [
+                1048,
+                297
+              ],
+              [
+                1115,
+                297
+              ],
+              [
+                1115,
+                332
+              ],
+              [
+                1048,
+                332
+              ]
+            ]
+          },
+          {
+            "text": "aisoc_test1",
+            "confidence": 0.9987,
+            "bbox": [
+              [
+                990,
+                354
+              ],
+              [
+                1086,
+                358
+              ],
+              [
+                1086,
+                376
+              ],
+              [
+                990,
+                372
+              ]
+            ]
+          },
+          {
+            "text": "Code",
+            "confidence": 0.9997,
+            "bbox": [
+              [
+                991,
+                470
+              ],
+              [
+                1039,
+                470
+              ],
+              [
+                1039,
+                492
+              ],
+              [
+                991,
+                492
+              ]
+            ]
+          },
+          {
+            "text": "1107",
+            "confidence": 0.7737,
+            "bbox": [
+              [
+                1125,
+                463
+              ],
+              [
+                1193,
+                463
+              ],
+              [
+                1193,
+                493
+              ],
+              [
+                1125,
+                493
+              ]
+            ]
+          },
+          {
+            "text": "Forget the password",
+            "confidence": 0.9775,
+            "bbox": [
+              [
+                1098,
+                511
+              ],
+              [
+                1242,
+                511
+              ],
+              [
+                1242,
+                528
+              ],
+              [
+                1098,
+                528
+              ]
+            ]
+          },
+          {
+            "text": "Log In",
+            "confidence": 0.969,
+            "bbox": [
+              [
+                1086,
+                553
+              ],
+              [
+                1140,
+                553
+              ],
+              [
+                1140,
+                575
+              ],
+              [
+                1086,
+                575
+              ]
+            ]
+          },
+          {
+            "text": "*",
+            "confidence": 0.8379,
+            "bbox": [
+              [
+                1005,
+                604
+              ],
+              [
+                1014,
+                604
+              ],
+              [
+                1014,
+                614
+              ],
+              [
+                1005,
+                614
+              ]
+            ]
+          },
+          {
+            "text": "",
+            "confidence": 0.0,
+            "bbox": [
+              [
+                1021,
+                597
+              ],
+              [
+                1091,
+                597
+              ],
+              [
+                1091,
+                618
+              ],
+              [
+                1021,
+                618
+              ]
+            ]
+          },
+          {
+            "text": "EN",
+            "confidence": 0.9994,
+            "bbox": [
+              [
+                1133,
+                597
+              ],
+              [
+                1156,
+                597
+              ],
+              [
+                1156,
+                614
+              ],
+              [
+                1133,
+                614
+              ]
+            ]
+          },
+          {
+            "text": "English",
+            "confidence": 0.9996,
+            "bbox": [
+              [
+                1155,
+                595
+              ],
+              [
+                1219,
+                595
+              ],
+              [
+                1219,
+                616
+              ],
+              [
+                1155,
+                616
+              ]
+            ]
+          }
+        ],
+        "processing_time": 4.6762,
+        "is_correct": true,
+        "accuracy": 1.0,
+        "match_type": "exact"
+      },
+      "easyocr": {
+        "image_path": "screenshot_20251119_210711.png",
+        "ocr_library": "easyocr",
+        "recognized_text": "KA TENSOE aisoc_testl Code Forget the password Log In Mmitty [English",
+        "results": [
+          {
+            "text": "KA",
+            "confidence": 0.1429,
+            "bbox": [
+              [
+                943,
+                325
+              ],
+              [
+                1005,
+                325
+              ],
+              [
+                1005,
+                361
+              ],
+              [
+                943,
+                361
+              ]
+            ]
+          },
+          {
+            "text": "TENSOE",
+            "confidence": 0.6257,
+            "bbox": [
+              [
+                0,
+                286
+              ],
+              [
+                875,
+                286
+              ],
+              [
+                875,
+                494
+              ],
+              [
+                0,
+                494
+              ]
+            ]
+          },
+          {
+            "text": "aisoc_testl",
+            "confidence": 0.9865,
+            "bbox": [
+              [
+                899,
+                383
+              ],
+              [
+                981,
+                383
+              ],
+              [
+                981,
+                399
+              ],
+              [
+                899,
+                399
+              ]
+            ]
+          },
+          {
+            "text": "Code",
+            "confidence": 0.9465,
+            "bbox": [
+              [
+                899,
+                487
+              ],
+              [
+                939,
+                487
+              ],
+              [
+                939,
+                503
+              ],
+              [
+                899,
+                503
+              ]
+            ]
+          },
+          {
+            "text": "Forget the password",
+            "confidence": 0.7452,
+            "bbox": [
+              [
+                988,
+                520
+              ],
+              [
+                1115,
+                520
+              ],
+              [
+                1115,
+                538
+              ],
+              [
+                988,
+                538
+              ]
+            ]
+          },
+          {
+            "text": "Log In",
+            "confidence": 0.8221,
+            "bbox": [
+              [
+                979,
+                561
+              ],
+              [
+                1025,
+                561
+              ],
+              [
+                1025,
+                577
+              ],
+              [
+                979,
+                577
+              ]
+            ]
+          },
+          {
+            "text": "Mmitty",
+            "confidence": 0.0294,
+            "bbox": [
+              [
+                921,
+                593
+              ],
+              [
+                984,
+                593
+              ],
+              [
+                984,
+                618
+              ],
+              [
+                921,
+                618
+              ]
+            ]
+          },
+          {
+            "text": "[English",
+            "confidence": 0.455,
+            "bbox": [
+              [
+                1039,
+                597
+              ],
+              [
+                1095,
+                597
+              ],
+              [
+                1095,
+                617
+              ],
+              [
+                1039,
+                617
+              ]
+            ]
+          }
+        ],
+        "processing_time": 1.8955,
+        "is_correct": false,
+        "accuracy": 0.0,
+        "match_type": "none"
+      },
+      "tesseract": {
+        "image_path": "screenshot_20251119_210711.png",
+        "ocr_library": "tesseract",
+        "recognized_text": "",
+        "results": [],
+        "processing_time": 0.4995,
+        "psm_mode": 7,
+        "is_correct": false,
+        "accuracy": 0.0,
+        "match_type": "none"
+      }
+    },
+    {
+      "image_path": "screenshot_20251119_214028.png",
+      "expected_captcha": "3320",
+      "description": "验证码测试4",
+      "paddleocr": {
+        "image_path": "screenshot_20251119_214028.png",
+        "ocr_library": "paddleocr",
+        "recognized_text": "TENSOF  aisoc_test1 3320 Code Forget the password Log In S 4 EN |English",
+        "results": [
+          {
+            "text": "TENSOF",
+            "confidence": 0.9486,
+            "bbox": [
+              [
+                0,
+                231
+              ],
+              [
+                955,
+                261
+              ],
+              [
+                948,
+                480
+              ],
+              [
+                0,
+                449
+              ]
+            ]
+          },
+          {
+            "text": "",
+            "confidence": 0.0,
+            "bbox": [
+              [
+                1045,
+                299
+              ],
+              [
+                1237,
+                303
+              ],
+              [
+                1236,
+                338
+              ],
+              [
+                1044,
+                334
+              ]
+            ]
+          },
+          {
+            "text": "aisoc_test1",
+            "confidence": 0.999,
+            "bbox": [
+              [
+                985,
+                357
+              ],
+              [
+                1081,
+                361
+              ],
+              [
+                1081,
+                379
+              ],
+              [
+                985,
+                375
+              ]
+            ]
+          },
+          {
+            "text": "3320",
+            "confidence": 0.9994,
+            "bbox": [
+              [
+                1125,
+                463
+              ],
+              [
+                1197,
+                467
+              ],
+              [
+                1196,
+                496
+              ],
+              [
+                1124,
+                492
+              ]
+            ]
+          },
+          {
+            "text": "Code",
+            "confidence": 0.9998,
+            "bbox": [
+              [
+                984,
+                473
+              ],
+              [
+                1033,
+                470
+              ],
+              [
+                1034,
+                492
+              ],
+              [
+                985,
+                495
+              ]
+            ]
+          },
+          {
+            "text": "Forget the password",
+            "confidence": 0.987,
+            "bbox": [
+              [
+                1094,
+                513
+              ],
+              [
+                1240,
+                513
+              ],
+              [
+                1240,
+                530
+              ],
+              [
+                1094,
+                530
+              ]
+            ]
+          },
+          {
+            "text": "Log In",
+            "confidence": 0.9987,
+            "bbox": [
+              [
+                1081,
+                555
+              ],
+              [
+                1137,
+                555
+              ],
+              [
+                1137,
+                577
+              ],
+              [
+                1081,
+                577
+              ]
+            ]
+          },
+          {
+            "text": "S",
+            "confidence": 0.1598,
+            "bbox": [
+              [
+                259,
+                568
+              ],
+              [
+                267,
+                562
+              ],
+              [
+                271,
+                568
+              ],
+              [
+                263,
+                574
+              ]
+            ]
+          },
+          {
+            "text": "4",
+            "confidence": 0.651,
+            "bbox": [
+              [
+                1018,
+                599
+              ],
+              [
+                1089,
+                597
+              ],
+              [
+                1089,
+                618
+              ],
+              [
+                1018,
+                620
+              ]
+            ]
+          },
+          {
+            "text": "EN",
+            "confidence": 0.9997,
+            "bbox": [
+              [
+                1131,
+                599
+              ],
+              [
+                1155,
+                599
+              ],
+              [
+                1155,
+                616
+              ],
+              [
+                1131,
+                616
+              ]
+            ]
+          },
+          {
+            "text": "|English",
+            "confidence": 0.9376,
+            "bbox": [
+              [
+                1152,
+                597
+              ],
+              [
+                1217,
+                597
+              ],
+              [
+                1217,
+                618
+              ],
+              [
+                1152,
+                618
+              ]
+            ]
+          }
+        ],
+        "processing_time": 4.7788,
+        "is_correct": true,
+        "accuracy": 1.0,
+        "match_type": "exact"
+      },
+      "easyocr": {
+        "image_path": "screenshot_20251119_214028.png",
+        "ocr_library": "easyocr",
+        "recognized_text": "ANI4wan TENSOF aisoc_testl Code 3320 Forget the password jajif+y [English Log",
+        "results": [
+          {
+            "text": "ANI4wan",
+            "confidence": 0.3364,
+            "bbox": [
+              [
+                945,
+                325
+              ],
+              [
+                1113,
+                325
+              ],
+              [
+                1113,
+                361
+              ],
+              [
+                945,
+                361
+              ]
+            ]
+          },
+          {
+            "text": "TENSOF",
+            "confidence": 0.8945,
+            "bbox": [
+              [
+                0,
+                286
+              ],
+              [
+                874,
+                286
+              ],
+              [
+                874,
+                494
+              ],
+              [
+                0,
+                494
+              ]
+            ]
+          },
+          {
+            "text": "aisoc_testl",
+            "confidence": 0.9865,
+            "bbox": [
+              [
+                899,
+                383
+              ],
+              [
+                981,
+                383
+              ],
+              [
+                981,
+                399
+              ],
+              [
+                899,
+                399
+              ]
+            ]
+          },
+          {
+            "text": "Code",
+            "confidence": 0.9465,
+            "bbox": [
+              [
+                899,
+                487
+              ],
+              [
+                939,
+                487
+              ],
+              [
+                939,
+                503
+              ],
+              [
+                899,
+                503
+              ]
+            ]
+          },
+          {
+            "text": "3320",
+            "confidence": 0.9976,
+            "bbox": [
+              [
+                1020,
+                478
+              ],
+              [
+                1078,
+                478
+              ],
+              [
+                1078,
+                504
+              ],
+              [
+                1020,
+                504
+              ]
+            ]
+          },
+          {
+            "text": "Forget the password",
+            "confidence": 0.7452,
+            "bbox": [
+              [
+                988,
+                520
+              ],
+              [
+                1115,
+                520
+              ],
+              [
+                1115,
+                538
+              ],
+              [
+                988,
+                538
+              ]
+            ]
+          },
+          {
+            "text": "jajif+y",
+            "confidence": 0.0925,
+            "bbox": [
+              [
+                923,
+                597
+              ],
+              [
+                983,
+                597
+              ],
+              [
+                983,
+                617
+              ],
+              [
+                923,
+                617
+              ]
+            ]
+          },
+          {
+            "text": "[English",
+            "confidence": 0.455,
+            "bbox": [
+              [
+                1039,
+                597
+              ],
+              [
+                1095,
+                597
+              ],
+              [
+                1095,
+                617
+              ],
+              [
+                1039,
+                617
+              ]
+            ]
+          },
+          {
+            "text": "Log",
+            "confidence": 0.9992,
+            "bbox": [
+              [
+                979.03,
+                557.25
+              ],
+              [
+                1010.88,
+                561.33
+              ],
+              [
+                1007.97,
+                578.75
+              ],
+              [
+                976.12,
+                573.67
+              ]
+            ]
+          }
+        ],
+        "processing_time": 1.9489,
+        "is_correct": true,
+        "accuracy": 1.0,
+        "match_type": "exact"
+      },
+      "tesseract": {
+        "image_path": "screenshot_20251119_214028.png",
+        "ocr_library": "tesseract",
+        "recognized_text": "",
+        "results": [],
+        "processing_time": 0.5211,
+        "psm_mode": 7,
+        "is_correct": false,
+        "accuracy": 0.0,
+        "match_type": "none"
+      }
+    },
+    {
+      "image_path": "screenshot_20251119_194459.png",
+      "expected_captcha": "4246",
+      "description": "验证码测试5",
+      "paddleocr": {
+        "image_path": "screenshot_20251119_194459.png",
+        "ocr_library": "paddleocr",
+        "recognized_text": "TENSOF # aisoc_test1 Code 346 Forget the password Log In  EN |English",
+        "results": [
+          {
+            "text": "TENSOF",
+            "confidence": 0.9868,
+            "bbox": [
+              [
+                0,
+                234
+              ],
+              [
+                956,
+                259
+              ],
+              [
+                950,
+                473
+              ],
+              [
+                0,
+                448
+              ]
+            ]
+          },
+          {
+            "text": "#",
+            "confidence": 0.4896,
+            "bbox": [
+              [
+                1046,
+                298
+              ],
+              [
+                1233,
+                303
+              ],
+              [
+                1232,
+                339
+              ],
+              [
+                1045,
+                333
+              ]
+            ]
+          },
+          {
+            "text": "aisoc_test1",
+            "confidence": 0.9991,
+            "bbox": [
+              [
+                988,
+                357
+              ],
+              [
+                1084,
+                361
+              ],
+              [
+                1084,
+                379
+              ],
+              [
+                988,
+                375
+              ]
+            ]
+          },
+          {
+            "text": "Code",
+            "confidence": 0.9998,
+            "bbox": [
+              [
+                988,
+                472
+              ],
+              [
+                1036,
+                469
+              ],
+              [
+                1037,
+                491
+              ],
+              [
+                989,
+                494
+              ]
+            ]
+          },
+          {
+            "text": "346",
+            "confidence": 0.9242,
+            "bbox": [
+              [
+                1175,
+                466
+              ],
+              [
+                1224,
+                466
+              ],
+              [
+                1224,
+                489
+              ],
+              [
+                1175,
+                489
+              ]
+            ]
+          },
+          {
+            "text": "Forget the password",
+            "confidence": 0.9996,
+            "bbox": [
+              [
+                1097,
+                513
+              ],
+              [
+                1242,
+                513
+              ],
+              [
+                1242,
+                530
+              ],
+              [
+                1097,
+                530
+              ]
+            ]
+          },
+          {
+            "text": "Log In",
+            "confidence": 0.9994,
+            "bbox": [
+              [
+                1085,
+                556
+              ],
+              [
+                1138,
+                556
+              ],
+              [
+                1138,
+                575
+              ],
+              [
+                1085,
+                575
+              ]
+            ]
+          },
+          {
+            "text": "",
+            "confidence": 0.0,
+            "bbox": [
+              [
+                1019,
+                599
+              ],
+              [
+                1090,
+                597
+              ],
+              [
+                1090,
+                618
+              ],
+              [
+                1019,
+                620
+              ]
+            ]
+          },
+          {
+            "text": "EN",
+            "confidence": 0.9998,
+            "bbox": [
+              [
+                1132,
+                599
+              ],
+              [
+                1155,
+                599
+              ],
+              [
+                1155,
+                616
+              ],
+              [
+                1132,
+                616
+              ]
+            ]
+          },
+          {
+            "text": "|English",
+            "confidence": 0.9387,
+            "bbox": [
+              [
+                1154,
+                597
+              ],
+              [
+                1218,
+                597
+              ],
+              [
+                1218,
+                618
+              ],
+              [
+                1154,
+                618
+              ]
+            ]
+          }
+        ],
+        "processing_time": 4.6964,
+        "is_correct": false,
+        "accuracy": 0.75,
+        "match_type": "partial"
+      },
+      "easyocr": {
+        "image_path": "screenshot_20251119_194459.png",
+        "ocr_library": "easyocr",
+        "recognized_text": "#ANIR4ma' TENSOF aisoc_testl Code 4246 Forget the password jajif+y [English Log",
+        "results": [
+          {
+            "text": "#ANIR4ma'",
+            "confidence": 0.0219,
+            "bbox": [
+              [
+                943,
+                324
+              ],
+              [
+                1101,
+                324
+              ],
+              [
+                1101,
+                360
+              ],
+              [
+                943,
+                360
+              ]
+            ]
+          },
+          {
+            "text": "TENSOF",
+            "confidence": 0.8945,
+            "bbox": [
+              [
+                0,
+                286
+              ],
+              [
+                874,
+                286
+              ],
+              [
+                874,
+                494
+              ],
+              [
+                0,
+                494
+              ]
+            ]
+          },
+          {
+            "text": "aisoc_testl",
+            "confidence": 0.9865,
+            "bbox": [
+              [
+                899,
+                383
+              ],
+              [
+                981,
+                383
+              ],
+              [
+                981,
+                399
+              ],
+              [
+                899,
+                399
+              ]
+            ]
+          },
+          {
+            "text": "Code",
+            "confidence": 0.9465,
+            "bbox": [
+              [
+                899,
+                487
+              ],
+              [
+                939,
+                487
+              ],
+              [
+                939,
+                503
+              ],
+              [
+                899,
+                503
+              ]
+            ]
+          },
+          {
+            "text": "4246",
+            "confidence": 0.9984,
+            "bbox": [
+              [
+                1044,
+                478
+              ],
+              [
+                1100,
+                478
+              ],
+              [
+                1100,
+                506
+              ],
+              [
+                1044,
+                506
+              ]
+            ]
+          },
+          {
+            "text": "Forget the password",
+            "confidence": 0.9599,
+            "bbox": [
+              [
+                989,
+                520
+              ],
+              [
+                1115,
+                520
+              ],
+              [
+                1115,
+                537
+              ],
+              [
+                989,
+                537
+              ]
+            ]
+          },
+          {
+            "text": "jajif+y",
+            "confidence": 0.0925,
+            "bbox": [
+              [
+                923,
+                597
+              ],
+              [
+                983,
+                597
+              ],
+              [
+                983,
+                617
+              ],
+              [
+                923,
+                617
+              ]
+            ]
+          },
+          {
+            "text": "[English",
+            "confidence": 0.455,
+            "bbox": [
+              [
+                1039,
+                597
+              ],
+              [
+                1095,
+                597
+              ],
+              [
+                1095,
+                617
+              ],
+              [
+                1039,
+                617
+              ]
+            ]
+          },
+          {
+            "text": "Log",
+            "confidence": 0.9992,
+            "bbox": [
+              [
+                979.03,
+                557.25
+              ],
+              [
+                1010.88,
+                561.33
+              ],
+              [
+                1007.97,
+                578.75
+              ],
+              [
+                976.12,
+                573.67
+              ]
+            ]
+          }
+        ],
+        "processing_time": 1.939,
+        "is_correct": true,
+        "accuracy": 1.0,
+        "match_type": "exact"
+      },
+      "tesseract": {
+        "image_path": "screenshot_20251119_194459.png",
+        "ocr_library": "tesseract",
+        "recognized_text": "",
+        "results": [],
+        "processing_time": 0.4971,
+        "psm_mode": 7,
+        "is_correct": false,
+        "accuracy": 0.0,
+        "match_type": "none"
+      }
+    },
+    {
+      "image_path": "screenshot_20251119_190055.png",
+      "expected_captcha": "5564",
+      "description": "验证码测试6",
+      "paddleocr": {
+        "image_path": "screenshot_20251119_190055.png",
+        "ocr_library": "paddleocr",
+        "recognized_text": "TENSOF  aisoc_test1 Code 5564. Forget the password Log In  EN |English -",
+        "results": [
+          {
+            "text": "TENSOF",
+            "confidence": 0.9749,
+            "bbox": [
+              [
+                0,
+                232
+              ],
+              [
+                953,
+                263
+              ],
+              [
+                946,
+                479
+              ],
+              [
+                0,
+                447
+              ]
+            ]
+          },
+          {
+            "text": "",
+            "confidence": 0.0,
+            "bbox": [
+              [
+                1042,
+                299
+              ],
+              [
+                1235,
+                302
+              ],
+              [
+                1235,
+                336
+              ],
+              [
+                1042,
+                333
+              ]
+            ]
+          },
+          {
+            "text": "aisoc_test1",
+            "confidence": 0.9991,
+            "bbox": [
+              [
+                984,
+                357
+              ],
+              [
+                1080,
+                361
+              ],
+              [
+                1080,
+                379
+              ],
+              [
+                984,
+                375
+              ]
+            ]
+          },
+          {
+            "text": "Code",
+            "confidence": 0.9998,
+            "bbox": [
+              [
+                984,
+                473
+              ],
+              [
+                1033,
+                470
+              ],
+              [
+                1034,
+                492
+              ],
+              [
+                985,
+                495
+              ]
+            ]
+          },
+          {
+            "text": "5564.",
+            "confidence": 0.9252,
+            "bbox": [
+              [
+                1145,
+                466
+              ],
+              [
+                1215,
+                462
+              ],
+              [
+                1216,
+                494
+              ],
+              [
+                1147,
+                498
+              ]
+            ]
+          },
+          {
+            "text": "Forget the password",
+            "confidence": 0.9985,
+            "bbox": [
+              [
+                1094,
+                513
+              ],
+              [
+                1239,
+                513
+              ],
+              [
+                1239,
+                530
+              ],
+              [
+                1094,
+                530
+              ]
+            ]
+          },
+          {
+            "text": "Log In",
+            "confidence": 0.9997,
+            "bbox": [
+              [
+                1081,
+                555
+              ],
+              [
+                1137,
+                555
+              ],
+              [
+                1137,
+                577
+              ],
+              [
+                1081,
+                577
+              ]
+            ]
+          },
+          {
+            "text": "",
+            "confidence": 0.0,
+            "bbox": [
+              [
+                1018,
+                599
+              ],
+              [
+                1089,
+                599
+              ],
+              [
+                1089,
+                620
+              ],
+              [
+                1018,
+                620
+              ]
+            ]
+          },
+          {
+            "text": "EN",
+            "confidence": 0.9929,
+            "bbox": [
+              [
+                1130,
+                600
+              ],
+              [
+                1155,
+                600
+              ],
+              [
+                1155,
+                616
+              ],
+              [
+                1130,
+                616
+              ]
+            ]
+          },
+          {
+            "text": "|English",
+            "confidence": 0.9469,
+            "bbox": [
+              [
+                1152,
+                597
+              ],
+              [
+                1217,
+                597
+              ],
+              [
+                1217,
+                618
+              ],
+              [
+                1152,
+                618
+              ]
+            ]
+          },
+          {
+            "text": "-",
+            "confidence": 0.4341,
+            "bbox": [
+              [
+                1002,
+                609
+              ],
+              [
+                1011,
+                609
+              ],
+              [
+                1011,
+                615
+              ],
+              [
+                1002,
+                615
+              ]
+            ]
+          }
+        ],
+        "processing_time": 4.6899,
+        "is_correct": true,
+        "accuracy": 1.0,
+        "match_type": "exact"
+      },
+      "easyocr": {
+        "image_path": "screenshot_20251119_190055.png",
+        "ocr_library": "easyocr",
+        "recognized_text": "#ANI%Sman TENSOF aisoc_testl Code Forget the password Mmitty [English Log",
+        "results": [
+          {
+            "text": "#ANI%Sman",
+            "confidence": 0.0218,
+            "bbox": [
+              [
+                943,
+                324
+              ],
+              [
+                1113,
+                324
+              ],
+              [
+                1113,
+                360
+              ],
+              [
+                943,
+                360
+              ]
+            ]
+          },
+          {
+            "text": "TENSOF",
+            "confidence": 0.8945,
+            "bbox": [
+              [
+                0,
+                286
+              ],
+              [
+                874,
+                286
+              ],
+              [
+                874,
+                494
+              ],
+              [
+                0,
+                494
+              ]
+            ]
+          },
+          {
+            "text": "aisoc_testl",
+            "confidence": 0.9865,
+            "bbox": [
+              [
+                899,
+                383
+              ],
+              [
+                981,
+                383
+              ],
+              [
+                981,
+                399
+              ],
+              [
+                899,
+                399
+              ]
+            ]
+          },
+          {
+            "text": "Code",
+            "confidence": 0.9465,
+            "bbox": [
+              [
+                899,
+                487
+              ],
+              [
+                939,
+                487
+              ],
+              [
+                939,
+                503
+              ],
+              [
+                899,
+                503
+              ]
+            ]
+          },
+          {
+            "text": "Forget the password",
+            "confidence": 0.7452,
+            "bbox": [
+              [
+                988,
+                520
+              ],
+              [
+                1115,
+                520
+              ],
+              [
+                1115,
+                538
+              ],
+              [
+                988,
+                538
+              ]
+            ]
+          },
+          {
+            "text": "Mmitty",
+            "confidence": 0.0294,
+            "bbox": [
+              [
+                921,
+                593
+              ],
+              [
+                984,
+                593
+              ],
+              [
+                984,
+                618
+              ],
+              [
+                921,
+                618
+              ]
+            ]
+          },
+          {
+            "text": "[English",
+            "confidence": 0.455,
+            "bbox": [
+              [
+                1039,
+                597
+              ],
+              [
+                1095,
+                597
+              ],
+              [
+                1095,
+                617
+              ],
+              [
+                1039,
+                617
+              ]
+            ]
+          },
+          {
+            "text": "Log",
+            "confidence": 0.9992,
+            "bbox": [
+              [
+                979.03,
+                557.25
+              ],
+              [
+                1010.88,
+                561.33
+              ],
+              [
+                1007.97,
+                578.75
+              ],
+              [
+                976.12,
+                573.67
+              ]
+            ]
+          }
+        ],
+        "processing_time": 1.9319,
+        "is_correct": false,
+        "accuracy": 0.0,
+        "match_type": "none"
+      },
+      "tesseract": {
+        "image_path": "screenshot_20251119_190055.png",
+        "ocr_library": "tesseract",
+        "recognized_text": "<— Lg ee © : oe ‘ 2",
+        "results": [
+          {
+            "text": "<—",
+            "confidence": 0.28,
+            "bbox": [
+              [
+                103,
+                617
+              ],
+              [
+                139,
+                617
+              ],
+              [
+                139,
+                634
+              ],
+              [
+                103,
+                634
+              ]
+            ]
+          },
+          {
+            "text": "Lg",
+            "confidence": 0.42,
+            "bbox": [
+              [
+                176,
+                556
+              ],
+              [
+                271,
+                556
+              ],
+              [
+                271,
+                650
+              ],
+              [
+                176,
+                650
+              ]
+            ]
+          },
+          {
+            "text": "ee",
+            "confidence": 0.29,
+            "bbox": [
+              [
+                276,
+                554
+              ],
+              [
+                374,
+                554
+              ],
+              [
+                374,
+                604
+              ],
+              [
+                276,
+                604
+              ]
+            ]
+          },
+          {
+            "text": "©",
+            "confidence": 0.17,
+            "bbox": [
+              [
+                382,
+                563
+              ],
+              [
+                415,
+                563
+              ],
+              [
+                415,
+                585
+              ],
+              [
+                382,
+                585
+              ]
+            ]
+          },
+          {
+            "text": ":",
+            "confidence": 0.44,
+            "bbox": [
+              [
+                571,
+                446
+              ],
+              [
+                578,
+                446
+              ],
+              [
+                578,
+                543
+              ],
+              [
+                571,
+                543
+              ]
+            ]
+          },
+          {
+            "text": "oe",
+            "confidence": 0.13,
+            "bbox": [
+              [
+                601,
+                532
+              ],
+              [
+                641,
+                532
+              ],
+              [
+                641,
+                566
+              ],
+              [
+                601,
+                566
+              ]
+            ]
+          },
+          {
+            "text": "‘",
+            "confidence": 0.53,
+            "bbox": [
+              [
+                728,
+                489
+              ],
+              [
+                761,
+                489
+              ],
+              [
+                761,
+                521
+              ],
+              [
+                728,
+                521
+              ]
+            ]
+          },
+          {
+            "text": "2",
+            "confidence": 0.34,
+            "bbox": [
+              [
+                891,
+                24
+              ],
+              [
+                1090,
+                24
+              ],
+              [
+                1090,
+                614
+              ],
+              [
+                891,
+                614
+              ]
+            ]
+          }
+        ],
+        "processing_time": 0.5627,
+        "psm_mode": 7,
+        "is_correct": false,
+        "accuracy": 0.0,
+        "match_type": "none"
+      }
+    },
+    {
+      "image_path": "screenshot_20251119_193345.png",
+      "expected_captcha": "5186",
+      "description": "验证码测试7",
+      "paddleocr": {
+        "image_path": "screenshot_20251119_193345.png",
+        "ocr_library": "paddleocr",
+        "recognized_text": "TENSOF  Username or Email address Password 518 Code Forget the password Log In  EN |English",
+        "results": [
+          {
+            "text": "TENSOF",
+            "confidence": 0.9864,
+            "bbox": [
+              [
+                0,
+                233
+              ],
+              [
+                954,
+                263
+              ],
+              [
+                947,
+                477
+              ],
+              [
+                0,
+                447
+              ]
+            ]
+          },
+          {
+            "text": "",
+            "confidence": 0.0,
+            "bbox": [
+              [
+                1045,
+                299
+              ],
+              [
+                1236,
+                304
+              ],
+              [
+                1235,
+                340
+              ],
+              [
+                1044,
+                334
+              ]
+            ]
+          },
+          {
+            "text": "Username or Email address",
+            "confidence": 0.9989,
+            "bbox": [
+              [
+                986,
+                358
+              ],
+              [
+                1217,
+                362
+              ],
+              [
+                1217,
+                379
+              ],
+              [
+                986,
+                376
+              ]
+            ]
+          },
+          {
+            "text": "Password",
+            "confidence": 0.9998,
+            "bbox": [
+              [
+                988,
+                417
+              ],
+              [
+                1067,
+                417
+              ],
+              [
+                1067,
+                431
+              ],
+              [
+                988,
+                431
+              ]
+            ]
+          },
+          {
+            "text": "518",
+            "confidence": 0.7013,
+            "bbox": [
+              [
+                1123,
+                462
+              ],
+              [
+                1206,
+                469
+              ],
+              [
+                1203,
+                504
+              ],
+              [
+                1120,
+                496
+              ]
+            ]
+          },
+          {
+            "text": "Code",
+            "confidence": 0.9996,
+            "bbox": [
+              [
+                988,
+                474
+              ],
+              [
+                1035,
+                474
+              ],
+              [
+                1035,
+                493
+              ],
+              [
+                988,
+                493
+              ]
+            ]
+          },
+          {
+            "text": "Forget the password",
+            "confidence": 0.9915,
+            "bbox": [
+              [
+                1097,
+                515
+              ],
+              [
+                1240,
+                515
+              ],
+              [
+                1240,
+                529
+              ],
+              [
+                1097,
+                529
+              ]
+            ]
+          },
+          {
+            "text": "Log In",
+            "confidence": 0.9343,
+            "bbox": [
+              [
+                1084,
+                555
+              ],
+              [
+                1138,
+                555
+              ],
+              [
+                1138,
+                577
+              ],
+              [
+                1084,
+                577
+              ]
+            ]
+          },
+          {
+            "text": "",
+            "confidence": 0.0,
+            "bbox": [
+              [
+                1019,
+                600
+              ],
+              [
+                1089,
+                598
+              ],
+              [
+                1089,
+                618
+              ],
+              [
+                1019,
+                620
+              ]
+            ]
+          },
+          {
+            "text": "EN",
+            "confidence": 0.9965,
+            "bbox": [
+              [
+                1132,
+                600
+              ],
+              [
+                1156,
+                600
+              ],
+              [
+                1156,
+                616
+              ],
+              [
+                1132,
+                616
+              ]
+            ]
+          },
+          {
+            "text": "|English",
+            "confidence": 0.9335,
+            "bbox": [
+              [
+                1153,
+                597
+              ],
+              [
+                1218,
+                597
+              ],
+              [
+                1218,
+                618
+              ],
+              [
+                1153,
+                618
+              ]
+            ]
+          }
+        ],
+        "processing_time": 4.7754,
+        "is_correct": false,
+        "accuracy": 0.75,
+        "match_type": "partial"
+      },
+      "easyocr": {
+        "image_path": "screenshot_20251119_193345.png",
+        "ocr_library": "easyocr",
+        "recognized_text": "#ANI%Sman TENSOE Username or Email address Password Code Forget the password Mmitty [English Log",
+        "results": [
+          {
+            "text": "#ANI%Sman",
+            "confidence": 0.0299,
+            "bbox": [
+              [
+                945,
+                324
+              ],
+              [
+                1113,
+                324
+              ],
+              [
+                1113,
+                360
+              ],
+              [
+                945,
+                360
+              ]
+            ]
+          },
+          {
+            "text": "TENSOE",
+            "confidence": 0.42,
+            "bbox": [
+              [
+                0,
+                286
+              ],
+              [
+                872,
+                286
+              ],
+              [
+                872,
+                494
+              ],
+              [
+                0,
+                494
+              ]
+            ]
+          },
+          {
+            "text": "Username or Email address",
+            "confidence": 0.8424,
+            "bbox": [
+              [
+                899,
+                383
+              ],
+              [
+                1095,
+                383
+              ],
+              [
+                1095,
+                399
+              ],
+              [
+                899,
+                399
+              ]
+            ]
+          },
+          {
+            "text": "Password",
+            "confidence": 0.9998,
+            "bbox": [
+              [
+                899,
+                435
+              ],
+              [
+                967,
+                435
+              ],
+              [
+                967,
+                451
+              ],
+              [
+                899,
+                451
+              ]
+            ]
+          },
+          {
+            "text": "Code",
+            "confidence": 0.9465,
+            "bbox": [
+              [
+                899,
+                487
+              ],
+              [
+                939,
+                487
+              ],
+              [
+                939,
+                503
+              ],
+              [
+                899,
+                503
+              ]
+            ]
+          },
+          {
+            "text": "Forget the password",
+            "confidence": 0.7452,
+            "bbox": [
+              [
+                988,
+                520
+              ],
+              [
+                1115,
+                520
+              ],
+              [
+                1115,
+                538
+              ],
+              [
+                988,
+                538
+              ]
+            ]
+          },
+          {
+            "text": "Mmitty",
+            "confidence": 0.0294,
+            "bbox": [
+              [
+                921,
+                593
+              ],
+              [
+                984,
+                593
+              ],
+              [
+                984,
+                618
+              ],
+              [
+                921,
+                618
+              ]
+            ]
+          },
+          {
+            "text": "[English",
+            "confidence": 0.455,
+            "bbox": [
+              [
+                1039,
+                597
+              ],
+              [
+                1095,
+                597
+              ],
+              [
+                1095,
+                617
+              ],
+              [
+                1039,
+                617
+              ]
+            ]
+          },
+          {
+            "text": "Log",
+            "confidence": 0.9998,
+            "bbox": [
+              [
+                979.03,
+                557.25
+              ],
+              [
+                1010.88,
+                561.33
+              ],
+              [
+                1007.97,
+                578.75
+              ],
+              [
+                976.12,
+                573.67
+              ]
+            ]
+          }
+        ],
+        "processing_time": 1.9389,
+        "is_correct": false,
+        "accuracy": 0.0,
+        "match_type": "none"
+      },
+      "tesseract": {
+        "image_path": "screenshot_20251119_193345.png",
+        "ocr_library": "tesseract",
+        "recognized_text": "",
+        "results": [],
+        "processing_time": 0.4847,
+        "psm_mode": 7,
+        "is_correct": false,
+        "accuracy": 0.0,
+        "match_type": "none"
+      }
+    }
+  ],
+  "summary": {
+    "total_images": 7,
+    "paddleocr": {
+      "correct_count": 4,
+      "partial_count": 3,
+      "total_time": 33.8084,
+      "results": [
+        {
+          "image": "screenshot_20251119_224119.png",
+          "expected": "5163",
+          "recognized": "TENSOF  aisoc_test1 Code 10 Forget the password Log In $  EN |English",
+          "is_correct": false,
+          "match_type": "partial",
+          "accuracy": 0.25,
+          "time": 5.3312
+        },
+        {
+          "image": "screenshot_20251120_111342.png",
+          "expected": "4992",
+          "recognized": "TENSOF  aisoc test1 Code 4992 Forget the password E Log In  EN English",
+          "is_correct": true,
+          "match_type": "exact",
+          "accuracy": 1.0,
+          "time": 4.8605
+        },
+        {
+          "image": "screenshot_20251119_210711.png",
+          "expected": "1107",
+          "recognized": "TENSOF  aisoc_test1 Code 1107 Forget the password Log In *  EN English",
+          "is_correct": true,
+          "match_type": "exact",
+          "accuracy": 1.0,
+          "time": 4.6762
+        },
+        {
+          "image": "screenshot_20251119_214028.png",
+          "expected": "3320",
+          "recognized": "TENSOF  aisoc_test1 3320 Code Forget the password Log In S 4 EN |English",
+          "is_correct": true,
+          "match_type": "exact",
+          "accuracy": 1.0,
+          "time": 4.7788
+        },
+        {
+          "image": "screenshot_20251119_194459.png",
+          "expected": "4246",
+          "recognized": "TENSOF # aisoc_test1 Code 346 Forget the password Log In  EN |English",
+          "is_correct": false,
+          "match_type": "partial",
+          "accuracy": 0.75,
+          "time": 4.6964
+        },
+        {
+          "image": "screenshot_20251119_190055.png",
+          "expected": "5564",
+          "recognized": "TENSOF  aisoc_test1 Code 5564. Forget the password Log In  EN |English -",
+          "is_correct": true,
+          "match_type": "exact",
+          "accuracy": 1.0,
+          "time": 4.6899
+        },
+        {
+          "image": "screenshot_20251119_193345.png",
+          "expected": "5186",
+          "recognized": "TENSOF  Username or Email address Password 518 Code Forget the password Log In  EN |English",
+          "is_correct": false,
+          "match_type": "partial",
+          "accuracy": 0.75,
+          "time": 4.7754
+        }
+      ],
+      "accuracy": 0.5714,
+      "avg_time": 4.8298
+    },
+    "easyocr": {
+      "correct_count": 2,
+      "partial_count": 1,
+      "total_time": 13.5495,
+      "results": [
+        {
+          "image": "screenshot_20251119_224119.png",
+          "expected": "5163",
+          "recognized": "#ANI%Sman TENSOF aisoc_testl Code Forget the password Mmitty [English Log",
+          "is_correct": false,
+          "match_type": "none",
+          "accuracy": 0.0,
+          "time": 1.964
+        },
+        {
+          "image": "screenshot_20251120_111342.png",
+          "expected": "4992",
+          "recognized": "#ANI%Sman TENSOE aisoc_testl Code 499 Forget the password jajif+y [English Log",
+          "is_correct": false,
+          "match_type": "partial",
+          "accuracy": 0.75,
+          "time": 1.9313
+        },
+        {
+          "image": "screenshot_20251119_210711.png",
+          "expected": "1107",
+          "recognized": "KA TENSOE aisoc_testl Code Forget the password Log In Mmitty [English",
+          "is_correct": false,
+          "match_type": "none",
+          "accuracy": 0.0,
+          "time": 1.8955
+        },
+        {
+          "image": "screenshot_20251119_214028.png",
+          "expected": "3320",
+          "recognized": "ANI4wan TENSOF aisoc_testl Code 3320 Forget the password jajif+y [English Log",
+          "is_correct": true,
+          "match_type": "exact",
+          "accuracy": 1.0,
+          "time": 1.9489
+        },
+        {
+          "image": "screenshot_20251119_194459.png",
+          "expected": "4246",
+          "recognized": "#ANIR4ma' TENSOF aisoc_testl Code 4246 Forget the password jajif+y [English Log",
+          "is_correct": true,
+          "match_type": "exact",
+          "accuracy": 1.0,
+          "time": 1.939
+        },
+        {
+          "image": "screenshot_20251119_190055.png",
+          "expected": "5564",
+          "recognized": "#ANI%Sman TENSOF aisoc_testl Code Forget the password Mmitty [English Log",
+          "is_correct": false,
+          "match_type": "none",
+          "accuracy": 0.0,
+          "time": 1.9319
+        },
+        {
+          "image": "screenshot_20251119_193345.png",
+          "expected": "5186",
+          "recognized": "#ANI%Sman TENSOE Username or Email address Password Code Forget the password Mmitty [English Log",
+          "is_correct": false,
+          "match_type": "none",
+          "accuracy": 0.0,
+          "time": 1.9389
+        }
+      ],
+      "accuracy": 0.2857,
+      "avg_time": 1.9356
+    },
+    "tesseract": {
+      "correct_count": 0,
+      "partial_count": 0,
+      "total_time": 3.4247,
+      "results": [
+        {
+          "image": "screenshot_20251119_224119.png",
+          "expected": "5163",
+          "recognized": "",
+          "is_correct": false,
+          "match_type": "none",
+          "accuracy": 0.0,
+          "time": 0.4338
+        },
+        {
+          "image": "screenshot_20251120_111342.png",
+          "expected": "4992",
+          "recognized": "",
+          "is_correct": false,
+          "match_type": "none",
+          "accuracy": 0.0,
+          "time": 0.4258
+        },
+        {
+          "image": "screenshot_20251119_210711.png",
+          "expected": "1107",
+          "recognized": "",
+          "is_correct": false,
+          "match_type": "none",
+          "accuracy": 0.0,
+          "time": 0.4995
+        },
+        {
+          "image": "screenshot_20251119_214028.png",
+          "expected": "3320",
+          "recognized": "",
+          "is_correct": false,
+          "match_type": "none",
+          "accuracy": 0.0,
+          "time": 0.5211
+        },
+        {
+          "image": "screenshot_20251119_194459.png",
+          "expected": "4246",
+          "recognized": "",
+          "is_correct": false,
+          "match_type": "none",
+          "accuracy": 0.0,
+          "time": 0.4971
+        },
+        {
+          "image": "screenshot_20251119_190055.png",
+          "expected": "5564",
+          "recognized": "<— Lg ee © : oe ‘ 2",
+          "is_correct": false,
+          "match_type": "none",
+          "accuracy": 0.0,
+          "time": 0.5627
+        },
+        {
+          "image": "screenshot_20251119_193345.png",
+          "expected": "5186",
+          "recognized": "",
+          "is_correct": false,
+          "match_type": "none",
+          "accuracy": 0.0,
+          "time": 0.4847
+        }
+      ],
+      "accuracy": 0.0,
+      "avg_time": 0.4892
+    }
+  }
+}

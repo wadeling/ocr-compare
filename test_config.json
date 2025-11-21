@@ -1,0 +1,40 @@
+{
+  "test_cases": [
+    {
+      "image_path": "screenshot_20251119_224119.png",
+      "expected_captcha": "5163",
+      "description": "验证码测试1"
+    },
+    {
+      "image_path": "screenshot_20251120_111342.png",
+      "expected_captcha": "4992",
+      "description": "验证码测试2"
+    },
+    {
+      "image_path": "screenshot_20251119_210711.png",
+      "expected_captcha": "1107",
+      "description": "验证码测试3"
+    },
+    {
+      "image_path": "screenshot_20251119_214028.png",
+      "expected_captcha": "3320",
+      "description": "验证码测试4"
+    },
+    {
+      "image_path": "screenshot_20251119_194459.png",
+      "expected_captcha": "4246",
+      "description": "验证码测试5"
+    },
+    {
+      "image_path": "screenshot_20251119_190055.png",
+      "expected_captcha": "5564",
+      "description": "验证码测试6"
+    },
+    {
+      "image_path": "screenshot_20251119_193345.png",
+      "expected_captcha": "5186",
+      "description": "验证码测试7"
+    }
+  ]
+}
+

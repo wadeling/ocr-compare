@@ -1,0 +1,272 @@
+{
+  "test_config": "test_config.json",
+  "test_time": "20251120_223539",
+  "results": [
+    {
+      "image_path": "screenshot_20251119_224119.png",
+      "expected_captcha": "5163",
+      "description": "验证码测试1",
+      "paddleocr": {
+        "image_path": "screenshot_20251119_224119.png",
+        "ocr_library": "paddleocr",
+        "recognized_text": "TENSOF  aisoc_test1 Code 10 Forget the password Log In $  EN |English",
+        "results": [
+          {
+            "text": "TENSOF",
+            "confidence": 0.9418,
+            "bbox": [
+              [
+                0,
+                235
+              ],
+              [
+                954,
+                260
+              ],
+              [
+                948,
+                474
+              ],
+              [
+                0,
+                449
+              ]
+            ]
+          },
+          {
+            "text": "",
+            "confidence": 0.0,
+            "bbox": [
+              [
+                1043,
+                299
+              ],
+              [
+                1235,
+                303
+              ],
+              [
+                1234,
+                338
+              ],
+              [
+                1042,
+                334
+              ]
+            ]
+          },
+          {
+            "text": "aisoc_test1",
+            "confidence": 0.997,
+            "bbox": [
+              [
+                984,
+                358
+              ],
+              [
+                1080,
+                361
+              ],
+              [
+                1080,
+                379
+              ],
+              [
+                984,
+                376
+              ]
+            ]
+          },
+          {
+            "text": "Code",
+            "confidence": 0.9998,
+            "bbox": [
+              [
+                986,
+                474
+              ],
+              [
+                1033,
+                474
+              ],
+              [
+                1033,
+                493
+              ],
+              [
+                986,
+                493
+              ]
+            ]
+          },
+          {
+            "text": "10",
+            "confidence": 0.6506,
+            "bbox": [
+              [
+                1184,
+                474
+              ],
+              [
+                1209,
+                474
+              ],
+              [
+                1209,
+                489
+              ],
+              [
+                1184,
+                489
+              ]
+            ]
+          },
+          {
+            "text": "Forget the password",
+            "confidence": 0.9979,
+            "bbox": [
+              [
+                1094,
+                514
+              ],
+              [
+                1240,
+                514
+              ],
+              [
+                1240,
+                531
+              ],
+              [
+                1094,
+                531
+              ]
+            ]
+          },
+          {
+            "text": "Log In",
+            "confidence": 0.9996,
+            "bbox": [
+              [
+                1081,
+                555
+              ],
+              [
+                1137,
+                555
+              ],
+              [
+                1137,
+                577
+              ],
+              [
+                1081,
+                577
+              ]
+            ]
+          },
+          {
+            "text": "$",
+            "confidence": 0.2367,
+            "bbox": [
+              [
+                1001,
+                606
+              ],
+              [
+                1011,
+                606
+              ],
+              [
+                1011,
+                615
+              ],
+              [
+                1001,
+                615
+              ]
+            ]
+          },
+          {
+            "text": "",
+            "confidence": 0.0,
+            "bbox": [
+              [
+                1018,
+                599
+              ],
+              [
+                1088,
+                599
+              ],
+              [
+                1088,
+                620
+              ],
+              [
+                1018,
+                620
+              ]
+            ]
+          },
+          {
+            "text": "EN",
+            "confidence": 0.9964,
+            "bbox": [
+              [
+                1130,
+                600
+              ],
+              [
+                1154,
+                600
+              ],
+              [
+                1154,
+                616
+              ],
+              [
+                1130,
+                616
+              ]
+            ]
+          },
+          {
+            "text": "|English",
+            "confidence": 0.9417,
+            "bbox": [
+              [
+                1152,
+                597
+              ],
+              [
+                1217,
+                597
+              ],
+              [
+                1217,
+                618
+              ],
+              [
+                1152,
+                618
+              ]
+            ]
+          }
+        ],
+        "processing_time": 5.5793,
+        "is_correct": false,
+        "accuracy": 0.25,
+        "match_type": "partial"
+      },
+      "easyocr": {
+        "image_path": "screenshot_20251119_224119.png",
+        "ocr_library": "easyocr",
+        "recognized_text": "#ANI%Sman TENSOF aisoc_testl Code Forget the password Mmitty [English Log",
+        "results": [
+          {
+            "text": "#ANI%Sman",
+            "confidence": 0.0218,
+            "bbox": [
+              [
+                

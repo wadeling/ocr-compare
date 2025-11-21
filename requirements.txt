@@ -1,0 +1,24 @@
+# OCR验证码对比测试系统依赖库
+
+# PaddleOCR
+paddlepaddle>=2.0.0
+paddleocr>=2.6.0
+
+# EasyOCR
+easyocr>=1.6.0
+
+# Tesseract OCR
+pytesseract>=0.3.10
+# 注意: 还需要安装Tesseract OCR引擎本身
+# macOS: brew install tesseract
+# Ubuntu: sudo apt-get install tesseract-ocr
+# Windows: 下载安装包 https://github.com/UB-Mannheim/tesseract/wiki
+
+# 图像处理
+Pillow>=9.0.0
+opencv-python>=4.5.0
+numpy>=1.21.0
+
+# 其他工具
+# (如果需要其他功能可以添加)
+

@@ -1,0 +1,8 @@
+﻿图片名称,期望验证码,描述,PaddleOCR结果,PaddleOCR准确率,PaddleOCR时间(秒),EasyOCR结果,EasyOCR准确率,EasyOCR时间(秒),Tesseract结果,Tesseract准确率,Tesseract时间(秒)
+screenshot_20251119_224119.png,5163,验证码测试1,TENSOF  aisoc_test1 Code 10 Forget the password Log In $  EN |English,0.25,5.1916,#ANI%Sman TENSOF aisoc_testl Code Forget the password Mmitty [English Log,0.0,1.9547,,0.0,0.4946
+screenshot_20251120_111342.png,4992,验证码测试2,TENSOF  aisoc test1 Code 4992 Forget the password E Log In  EN English,1.0,4.816,#ANI%Sman TENSOE aisoc_testl Code 499 Forget the password jajif+y [English Log,0.75,1.9196,,0.0,0.4856
+screenshot_20251119_210711.png,1107,验证码测试3,TENSOF  aisoc_test1 Code 1107 Forget the password Log In *  EN English,1.0,4.7185,KA TENSOE aisoc_testl Code Forget the password Log In Mmitty [English,0.0,1.9126,,0.0,0.4949
+screenshot_20251119_214028.png,3320,验证码测试4,TENSOF  aisoc_test1 3320 Code Forget the password Log In S 4 EN |English,1.0,4.6739,ANI4wan TENSOF aisoc_testl Code 3320 Forget the password jajif+y [English Log,1.0,1.928,,0.0,0.4818
+screenshot_20251119_194459.png,4246,验证码测试5,TENSOF # aisoc_test1 Code 346 Forget the password Log In  EN |English,0.75,4.6288,#ANIR4ma' TENSOF aisoc_testl Code 4246 Forget the password jajif+y [English Log,1.0,1.9246,,0.0,0.4892
+screenshot_20251119_190055.png,5564,验证码测试6,TENSOF  aisoc_test1 Code 5564. Forget the password Log In  EN |English -,1.0,4.6974,#ANI%Sman TENSOF aisoc_testl Code Forget the password Mmitty [English Log,0.0,1.9183,<— Lg ee © : oe ‘ 2,0.0,0.5719
+screenshot_20251119_193345.png,5186,验证码测试7,TENSOF  Username or Email address Password 518 Code Forget the password Log In  EN |English,0.75,4.7791,#ANI%Sman TENSOE Username or Email address Password Code Forget the password Mmitty [English Log,0.0,1.9479,,0.0,0.5089
